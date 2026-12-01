@@ -4,13 +4,15 @@
 
 本项目为 MSI Afterburner 提供简体中文界面翻译,基于 RTMUI(RivaTuner 用户可扩展本地化引擎)实现,无需修改应用程序本体即可完成界面、菜单、提示与帮助文档的本地化。
 
+本仓库仅包含 Afterburner 的文本本地化文件。中文皮肤、RTSS 汉化与一键安装器不在范围内,由 [prajna0/MSI-Afterburner-zh-CN](https://github.com/prajna0/MSI-Afterburner-zh-CN) 单独维护,见[相关资源](#相关资源)。
+
 ## 适配软件版本
 
 | 项目 | 信息 |
 |---|---|
 | 软件名称 | MSI Afterburner |
-| 软件版本 | 4.6.7.17439 |
-| 文件版本 | 4.6.7.17439 |
+| 软件版本 | 4.6.7.19412(Beta 5) |
+| 文件版本 | 4.6.7.19412 |
 | 版权年份 | © 2009-2025 |
 | 本地化包标识 | CHN |
 | 显示语言名 | Simplified Chinese |
@@ -25,22 +27,25 @@ Localization\CHN\
 ├── Description                      本地化包描述文件(语言名/图标/创建者)
 ├── zhcn.ico                         语言图标
 ├── README.md                        本说明文档
-├── Help\                            上下文帮助文件(234 个)
-│   ├── BUTTON_*.txt                 主界面按钮提示(20 个)
-│   ├── SLIDER_*.txt / TEXT_*.txt    滑块与文本提示(15 个)
+├── Help\                            上下文帮助文件(236 个)
+│   ├── BUTTON_*.txt                 主界面按钮提示(40 个)
+│   ├── SLIDER_*.txt / TEXT_*.txt    滑块与文本提示(24 个)
 │   ├── PLACEHOLDER_MON_WND          监控窗口占位说明
+│   ├── VOLTAGE_FREQUENCY_EDITOR     电压/频率编辑器提示
 │   ├── Info\                        信息窗口帮助(5 个)
-│   ├── Plugins\Monitoring\          监控插件帮助(8 个)
+│   ├── Plugins\Monitoring\          监控插件帮助(9 个)
 │   └── Properties\                  高级属性帮助
 │       ├── Benchmark\               基准测试(6 个)
 │       ├── Fan\                     风扇控制(8 个)
 │       ├── General\                 通用设置(24 个)
 │       ├── Monitoring\              监控设置(含 LayoutEditor、PluginsSettings、AlarmSettings 子目录)
 │       ├── On-Screen Display\       屏幕显示(10 个)
-│       ├── Profiles\                配置文件(10 个)
+│       ├── Profiles\                配置文件(9 个)
 │       ├── Screen capture\          屏幕捕获(6 个)
 │       ├── User interface\          用户界面(11 个)
-│       └── Video capture\           视频捕获(28 个)
+│       └── Video capture\           视频捕获(30 个)
+├── Messages\                        运行时消息文本
+│   └── GPUSafeguard                 12VHPWR 电源故障警告
 └── Translation\                     翻译数据库(35 个)
     ├── Localization\                语言下拉框中各语言名称的翻译(16 个)
     │   └── <LANG>\Description       每种语言对应一个 Description 文件
@@ -105,6 +110,10 @@ Localization\CHN\
 3. 切换到 `<User interface>`(用户界面)选项卡
 4. 在 `Language`(语言)下拉框中选择 `Simplified Chinese`
 5. 点击 `Apply`(应用)并重启程序
+
+## 相关资源
+
+- 中文皮肤、RTSS 简体中文本地化与离线一键安装器:[prajna0/MSI-Afterburner-zh-CN](https://github.com/prajna0/MSI-Afterburner-zh-CN)
 
 ## 验证方法
 
@@ -171,6 +180,7 @@ $files = Get-ChildItem -Path $chnRoot -Recurse -File
 - **来自 `RTHAL.dll` ANSI 的 `°C`**:`#src` 写 `癈`(GBK 字节 `B0 43`),`#dst` 写 `°C`(GBK 字节 `A1 E3 43`)
 - **来自 `MSIAfterburner.exe` UTF-16 的 `°C`**:`#src` 写 `°C`(GBK 字节 `A1 E3 43`),`#dst` 写 `°C`
 - **不可混用**:把 ANSI 来源的 `°C` 误写为 `°C` 会导致 `#src` 无法匹配,翻译失败
+- 同时兼容两种来源的文本时,分别保留 `°C` 和 `癈` 两个 `#src`,共用相同的译文
 
 ### 判断 °C 来源的方法
 
@@ -195,24 +205,27 @@ $a1 = $cp1252.GetBytes($target)
 
 ### CHN 翻译包中所有 °C 条目清单
 
-> 2026-07-13 核验完成,共 7 处
+> 标注「兼容条目」的 `#src` 为同时兼容两种来源而新增,与对应条目共用相同译文。
 
 **已改为 `癈`(匹配 RTHAL.dll ANSI):**
 
 | 文件 | 行号 | `#src` 内容 | RTHAL.dll 偏移 |
 |---|---|---|---|
 | `Translation\MSIAfterburner.exe\Dialogs` | 90 | `Temperature, 癈` | 640464 |
+| `Translation\MSIAfterburner.exe\Dialogs` | 114 | `Temperature hysteresis (in 癈)` | 兼容条目 |
 | `Translation\MSIAfterburner.exe\Internal` | 62 | `癈` | (独立单位) |
 | `Translation\MSIAfterburner.exe\Internal` | 66 | `%d癈` | (独立单位) |
-| `Translation\MSIAfterburner.exe\Internal` | 470 | `Reference temperature : %d 癈` | 661108 |
+| `Translation\MSIAfterburner.exe\Internal` | 477 | `Reference temperature : %d 癈` | 661108 |
 
 **保持 `°C`(匹配 exe UTF-16):**
 
 | 文件 | 行号 | `#src` 内容 | exe 偏移 |
 |---|---|---|---|
-| `Translation\MSIAfterburner.exe\Dialogs` | 108 | `Temperature hysteresis (in °C)` | 752368 |
+| `Translation\MSIAfterburner.exe\Dialogs` | 93 | `Temperature, °C` | 兼容条目 |
+| `Translation\MSIAfterburner.exe\Dialogs` | 111 | `Temperature hysteresis (in °C)` | 752368 |
 | `Translation\MSIAfterburner.exe\Internal` | 58 | `°C` | (独立单位) |
-| `Translation\MSIAfterburner.exe\StringTable` | 622 | `%d°C` | 816652 |
+| `Translation\MSIAfterburner.exe\Internal` | 489 | `Reference temperature : %d °C` | 兼容条目 |
+| `Translation\MSIAfterburner.exe\StringTable` | 623 | `%d°C` | 816652 |
 
 ### 工具陷阱
 

@@ -179,26 +179,26 @@
 #dst GPU 引擎 29 使用率
 #end
 #src GPU%d dedicated memory usage
-#dst GPU%d 专用显存使用率
+#dst GPU%d 专用显存占用
 #end
 #src GPU%d shared memory usage
-#dst GPU%d 共享显存使用率
+#dst GPU%d 共享内存占用
 #end
 #src GPU%d dedicated memory usage \ process
-#dst GPU%d 专用显存使用率 \ 进程
+#dst GPU%d 专用显存占用 \ 进程
 #end
 #src GPU%d shared memory usage \ process
-#dst GPU%d 共享显存使用率 \ 进程
+#dst GPU%d 共享内存占用 \ 进程
 #end
 #src GPU dedicated memory usage
-#dst GPU 专用显存使用率
+#dst GPU 专用显存占用
 #end
 #src GPU shared memory usage
-#dst GPU 共享显存使用率
+#dst GPU 共享内存占用
 #end
 #src GPU dedicated memory usage \ process
-#dst GPU 专用显存使用率 \ 进程
+#dst GPU 专用显存占用 \ 进程
 #end
 #src GPU shared memory usage \ process
-#dst GPU 共享显存使用率 \ 进程
+#dst GPU 共享内存占用 \ 进程
 #end

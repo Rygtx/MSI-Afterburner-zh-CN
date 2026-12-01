@@ -50,10 +50,10 @@
 #dst 帧率
 #end
 #src Memory usage
-#dst 显存使用率
+#dst 显存占用
 #end
 #src GPU%d memory usage
-#dst GPU%d 显存使用率
+#dst GPU%d 显存占用
 #end
 #src °C
 #dst °C
@@ -191,10 +191,10 @@
 #end
 
 #src Memory usage \ process
-#dst 内存使用率 \ 进程
+#dst 显存占用 \ 进程
 #end
 #src GPU%d memory usage \ process
-#dst GPU%d 内存使用率 \ 进程
+#dst GPU%d 显存占用 \ 进程
 #end
 #src Power percent
 #dst 功耗百分比
@@ -209,13 +209,13 @@
 #dst CPU%d 使用率
 #end
 #src RAM usage
-#dst RAM 使用率
+#dst 内存占用
 #end
 #src RAM usage \ process
-#dst RAM 使用率 \ 进程
+#dst 内存占用 \ 进程
 #end
 #src Commit charge
-#dst 提交内存
+#dst 已提交内存
 #end
 #src CPU temperature
 #dst CPU 温度
@@ -383,19 +383,19 @@
 #dst <杂项插件>
 #end
 #src Framerate Min
-#dst 帧率 最小值
+#dst 最低帧率
 #end
 #src Framerate Avg
-#dst 帧率 平均值
+#dst 平均帧率
 #end
 #src Framerate Max
-#dst 帧率 最大值
+#dst 最高帧率
 #end
 #src Framerate 1% Low
-#dst 帧率 1% 最低
+#dst 1% 低帧率
 #end
 #src Framerate 0.1% Low
-#dst 帧率 0.1% 最低
+#dst 0.1% 低帧率
 #end
 #src CPU power
 #dst CPU 功耗
@@ -456,7 +456,7 @@
 #end
 
 #src Dumping thermal changes, last dump : %s
-#dst 转储温度变化,上次转储:%s
+#dst 正在记录温度引起的曲线变化，上次保存：%s
 #end
 
 #src Go to voltage
@@ -473,16 +473,47 @@
 #src %+dMHz
 #dst %+dMHz
 #end
-#end
 
 #src Reference temperature : %d 癈
 #dst 参考温度:%d °C
 #end
 
 #src Voltage from
-#dst 电压从
+#dst 电压下限
 #end
 
 #src Voltage to
-#dst 电压到
+#dst 电压上限
+#end
+
+#src Reference temperature : %d °C
+#dst 参考温度：%d °C
+#end
+
+#src Point %d
+#dst 节点 %d
+#end
+
+#src Crossbar clock
+#dst 交叉开关频率
+#end
+
+#src GPU%d crossbar clock
+#dst GPU%d 交叉开关频率
+#end
+
+#src System clock
+#dst 系统频率
+#end
+
+#src GPU%d system clock
+#dst GPU%d 系统频率
+#end
+
+#src Display driver rail %s
+#dst 显卡驱动电压轨 %s
+#end
+
+#src out of warranty
+#dst 超出保修范围
 #end
