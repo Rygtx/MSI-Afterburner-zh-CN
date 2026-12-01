@@ -72,11 +72,11 @@
 #end
 
 #src Emulated %s on %s GPU
-#dst 在 %s GPU 上模拟 %s
+#dst 模拟 %s（基于 %s GPU）
 #end
 
 #src %s on %s GPU
-#dst 在 %s GPU 上的 %s
+#dst %s（基于 %s GPU）
 #end
 
 #src %-20s : %s
@@ -144,7 +144,7 @@
 #end
 
 #src Updating %d graph(s) with %d ms period, polling time : %.3f ms, GUI time : %.3f ms
-#dst 正在以 %d 毫秒周期更新 %d 个图表,轮询时间:%.3f 毫秒,GUI 时间:%.3f 毫秒
+#dst 正在更新 %d 个图表，周期 %d 毫秒，轮询耗时 %.3f 毫秒，界面耗时 %.3f 毫秒
 #end
 
 #src Updating fan speed(s) with %d ms period, update time : %.3f ms
@@ -156,7 +156,7 @@
 #end
 
 #src Tip: MSI Afterburner is currently minimized to system tray area. You may click its' tray icon to bring MSI Afterburner window to top.
-#dst 提示:MSI Afterburner 当前已最小化到系统托盘区域。您可以点击其托盘图标将 MSI Afterburner 窗口置顶。
+#dst 提示：MSI Afterburner 已最小化到系统托盘。点击托盘图标可重新显示主窗口。
 #end
 
 #src Failed to restore main window DIB cache!
@@ -308,15 +308,15 @@
 #end
 
 #src Log session terminated due to write failure
-#dst 日志会话因写入失败而终止
+#dst 写入失败，已停止记录日志
 #end
 
 #src Log session terminated due to user request
-#dst 由于用户请求,日志会话已终止
+#dst 已按用户要求停止记录日志
 #end
 
 #src Log session terminated due to log size overflow
-#dst 日志会话因日志大小溢出而终止
+#dst 日志已达到大小上限，已停止记录
 #end
 
 #src Logging to %s (%I64u bytes)
@@ -444,11 +444,11 @@
 #end
 
 #src Clock limits have been extended. Please reboot the PC in order to apply the changes.
-#dst 时钟限制已扩展。请重新启动电脑以应用更改。
+#dst 已扩展频率范围，重启电脑后生效。
 #end
 
 #src Clock limits have been restored. Please reboot the PC in order to apply the changes.
-#dst 时钟限制已恢复。请重新启动电脑以应用更改。
+#dst 已恢复频率范围，重启电脑后生效。
 #end
 
 #src It is strongly recommended to reboot the PC in order to detect default settings properly. Do you want to reboot it right now? Answer NO to detect default settings without rebooting the PC.

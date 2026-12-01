@@ -5,7 +5,7 @@
 #dst 传感器
 #end
 #src Sensors exported to %s!
-#dst 传感器导出到%s!
+#dst 传感器列表已导出到 %s。
 #end
 #src Source
 #dst 来源
@@ -20,7 +20,7 @@
 #dst 风扇转速
 #end
 #src Current
-#dst 当前
+#dst 电流
 #end
 #src Power
 #dst 功耗
@@ -35,16 +35,16 @@
 #dst 其他
 #end
 #src GPU temperature
-#dst GPU温度
+#dst GPU 温度
 #end
 #src PCB temperature
-#dst 环境温度
+#dst PCB 温度
 #end
 #src Memory temperature
-#dst 内存温度
+#dst 显存温度
 #end
 #src VRM temperature
-#dst VRM温度
+#dst VRM 温度
 #end
 #src Fan tachometer
 #dst 风扇转速表
@@ -56,13 +56,13 @@
 #dst 着色器频率
 #end
 #src Memory clock
-#dst 内存频率
+#dst 显存频率
 #end
 #src GPU usage
-#dst GPU利用率
+#dst GPU 使用率
 #end
 #src Memory usage
-#dst 内存利用率
+#dst 显存占用
 #end
 #src FB usage
 #dst FB利用率
@@ -74,28 +74,28 @@
 #dst BUS利用率
 #end
 #src GPU voltage
-#dst GPU电压
+#dst GPU 电压
 #end
 #src Aux voltage
-#dst 补偿电压
+#dst 辅助电压
 #end
 #src Memory voltage
-#dst 内存电压
+#dst 显存电压
 #end
 #src Framerate
-#dst 帧速率
+#dst 帧率
 #end
 #src Frametime
 #dst 帧时间
 #end
 #src Framerate Min
-#dst 帧速率最小值
+#dst 最低帧率
 #end
 #src Framerate Avg
-#dst 帧速率平均值
+#dst 平均帧率
 #end
 #src Framerate Max
-#dst 帧速率最大值
+#dst 最高帧率
 #end
 #src Framerate 1% Low
 #dst 1% 低帧率
@@ -107,7 +107,7 @@
 #dst 温度限制
 #end
 #src Power limit
-#dst 功率限制
+#dst 功耗限制
 #end
 #src Voltage limit
 #dst 电压限制
@@ -116,13 +116,13 @@
 #dst 无负载限制
 #end
 #src CPU usage
-#dst CPU利用率
+#dst CPU 使用率
 #end
 #src RAM usage
-#dst RAM利用率
+#dst 内存占用
 #end
 #src Commit charge
-#dst 已分配内存
+#dst 已提交内存
 #end
 #src CPU temperature
 #dst CPU温度
@@ -134,55 +134,55 @@
 #dst CPU频率
 #end
 #src Aux2 voltage
-#dst 补偿电压2
+#dst 辅助电压 2
 #end
 #src GPU temperature 2
-#dst GPU温度2
+#dst GPU 温度 2
 #end
 #src PCB temperature 2
-#dst 环境温度2
+#dst PCB 温度 2
 #end
 #src Memory temperature 2
-#dst 内存温度2
+#dst 显存温度 2
 #end
 #src VRM temperature 2
-#dst VRM温度2
+#dst VRM 温度 2
 #end
 #src GPU temperature 3
-#dst GPU温度3
+#dst GPU 温度 3
 #end
 #src PCB temperature 3
-#dst 环境温度3
+#dst PCB 温度 3
 #end
 #src Memory temperature 3
-#dst 内存温度3
+#dst 显存温度 3
 #end
 #src VRM temperature 3
-#dst VRM温度3
+#dst VRM 温度 3
 #end
 #src GPU temperature 4
-#dst GPU温度4
+#dst GPU 温度 4
 #end
 #src PCB temperature 4
-#dst 环境温度4
+#dst PCB 温度 4
 #end
 #src Memory temperature 4
-#dst 内存温度4
+#dst 显存温度 4
 #end
 #src VRM temperature 4
-#dst VRM温度4
+#dst VRM 温度 4
 #end
 #src GPU temperature 5
-#dst GPU温度5
+#dst GPU 温度 5
 #end
 #src PCB temperature 5
-#dst 环境温度5
+#dst PCB 温度 5
 #end
 #src Memory temperature 5
-#dst 内存温度5
+#dst 显存温度 5
 #end
 #src VRM temperature 5
-#dst VRM温度5
+#dst VRM 温度 5
 #end
 #src <GPU plugin>
 #dst <GPU插件>
@@ -224,7 +224,7 @@
 #dst 叠加层编辑器
 #end
 #src Overlay editor - %s
-#dst 叠加编辑器 - %s
+#dst 叠加层编辑器 - %s
 #end
 #src Undo / Redo : %d / %d
 #dst 撤销 / 重做 : %d / %d
@@ -236,7 +236,7 @@
 #dst 撤销 / 重做
 #end
 #src Layer %d of %d\tPos (%d, %d)\tExt (%d, %d)
-#dst 图层 %d 来自 %d\t位置 (%d, %d)\t尺寸 (%d, %d)
+#dst 图层 %d / %d\t位置 (%d, %d)\t尺寸 (%d, %d)
 #end
 #src Layer info
 #dst 图层信息
@@ -245,19 +245,19 @@
 #dst \t超文本 %d / %d\t缓冲 %d / %d
 #end
 #src Do you want to save changes in %s overlay layout?
-#dst 你想保存 %s 叠加布局中的变化吗？
+#dst 是否保存对叠加层布局 %s 的更改？
 #end
 #src Overlay layout files (*.ovl)|*.ovl||
-#dst 叠加布局文件 (*.ovl)|*.ovl||
+#dst 叠加层布局文件 (*.ovl)|*.ovl||
 #end
 #src PNG image files (*.png)|*.png||
 #dst PNG图像文件 (*.png)|*.png||
 #end
 #src Warning! This will set your On-Screen Display rendering mode, raster font and zoom settings to layout creator's ones. Do you want to continue?
-#dst 警告! 这将把你的屏幕显示渲染模式、光栅字体和缩放设置设置为布局创建者的设置。你想继续吗？
+#dst 此操作会将 OSD 渲染模式、光栅字体和缩放设为布局作者使用的设置。是否继续？
 #end
 #src Cur (%d, %d)\tPos (%d, %d)\tExt (%d, %d)
-#dst Cur (%d, %d)\t位置 (%d, %d)\t尺寸 (%d, %d)
+#dst 光标 (%d, %d)\t位置 (%d, %d)\t尺寸 (%d, %d)
 #end
 #src Table
 #dst 表
@@ -284,7 +284,7 @@
 #dst Windows性能计数器
 #end
 #src Layer %d of %d\tPos (%s, %s)\tExt (%d, %d)
-#dst 图层 %d 来自 %d\t位置 (%s, %s)\t尺寸 (%d, %d)
+#dst 图层 %d / %d\t位置 (%s, %s)\t尺寸 (%d, %d)
 #end
 #src left
 #dst 左部

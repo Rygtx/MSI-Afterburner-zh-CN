@@ -29,7 +29,7 @@
 #dst 无法初始化主窗口！
 #end
 #src Beta %d
-#dst Beta %d
+#dst 测试版 %d
 #end
 #src compiled on %d-%m-%Y %H:%M:%S
 #dst 编译于 %d-%m-%Y %H:%M:%S
@@ -41,7 +41,7 @@
 #dst 无法加载 RTSSHooks.dll 库！
 #end
 #src Tip: %PRODUCTNAME% is currently minimized to system tray area. You may click its' tray icon to bring %PRODUCTNAME% window to top.
-#dst %PRODUCTNAME% 目前被最小化到系统托盘区域。您可以点击其“托盘图标”重新唤出 %PRODUCTNAME% 窗口。
+#dst 提示：%PRODUCTNAME% 已最小化到系统托盘。点击托盘图标可重新显示 %PRODUCTNAME% 窗口。
 #end
 #src Failed to restore main window DIB cache!
 #dst 无法恢复主窗口DIB缓存！
@@ -65,7 +65,7 @@
 #dst 位图文件 (*.bmp)|*.bmp||
 #end
 #src There is no new version available at this time. Currently installed version is up to date.
-#dst 目前没有新版本可用。目前安装的版本是最新的。
+#dst 当前已是最新版本。
 #end
 #src %PRODUCTNAME% v%s is available for download. Do you want to open the download page now?
 #dst %PRODUCTNAME% v%s 可供下载。您要立即打开下载页面吗？
@@ -110,7 +110,7 @@
 #dst 需要重新启动才能完成 %PRODUCTNAME% 的安装!
 #end
 #src Some system components cannot be hooked right now. It is strongly recommended to restart application.
-#dst 某些系统组件现在无法挂钩钩取。强烈建议重新启动应用程序。
+#dst 暂时无法挂钩部分系统组件。强烈建议重启应用程序。
 #end
 #src Skin scaling %d%%
 #dst 皮肤缩放 %d%%
@@ -128,22 +128,22 @@
 #dst 请输入 %d-%d  范围内的整数值！
 #end
 #src Active 3D application
-#dst 活动的3D应用程序
+#dst 当前 3D 应用程序
 #end
 #src Properties
 #dst 属性
 #end
 #src Add profile
-#dst 添加个人配置
+#dst 添加配置文件
 #end
 #src Add exclusion
-#dst 添加排除
+#dst 添加排除项
 #end
 #src Required DirectX runtimes are not installed! On-Screen Display may not function properly!
-#dst 未安装所需的DirectX运行库！（尝试更新DX解决O(∩_∩)O）屏幕显示(OSD)可能无法正常工作！
+#dst 缺少所需的 DirectX 运行库，屏幕显示（OSD）可能无法正常工作。
 #end
 #src %s components cannot be hooked right now. It is strongly recommended to restart application.
-#dst 目前不可能实现%s组件。强烈建议重新启动应用程序。
+#dst 暂时无法挂钩 %s 组件。强烈建议重启应用程序。
 #end
 #src %s is not found, installation is corrupted!
 #dst 找不到 %s，安装已损坏！

@@ -45,34 +45,34 @@
 #dst 强制恒定电压
 #end
 #src Restore settings after suspended mode
-#dst 挂起模式后恢复设置
+#dst 唤醒后恢复设置
 #end
 #src Graphics processor type
 #dst 图形处理器类型
 #end
 #src Update checking properties
-#dst 更新检查属性
+#dst 更新检查
 #end
 #src Check for available product updates
 #dst 检查可用的产品更新
 #end
 #src Check for available product beta versions
-#dst 检查可用的产品测试版本
+#dst 同时检查测试版
 #end
 #src never
 #dst 从不
 #end
 #src on startup
-#dst 启动时
+#dst 每次启动时
 #end
 #src on startup daily
-#dst 启动时每日
+#dst 启动时（每天一次）
 #end
 #src on startup weekly
-#dst 启动时每周
+#dst 启动时（每周一次）
 #end
 #src on startup monthly
-#dst 启动时每月
+#dst 启动时（每月一次）
 #end
 #src Check now
 #dst 立即检查
@@ -137,19 +137,19 @@
 #dst 当日志大小超过此值时停止记录(单位:MB)
 #end
 #src Recreate existing log files
-#dst 重建现有日志文件
+#dst 覆盖已有日志文件
 #end
 #src Active hardware monitoring graphs
-#dst 活动硬件监控图表
+#dst 硬件监控图表
 #end
 #src Override group name
-#dst 覆盖组名
+#dst 自定义分组名称
 #end
 #src Enable data filtering
 #dst 启用数据过滤
 #end
 #src Show in On-Screen Display
-#dst 在屏幕显示中显示
+#dst 在 OSD 中显示
 #end
 #src Show in Logitech keyboard LCD display
 #dst 在罗技键盘 LCD 显示屏上显示
@@ -165,13 +165,13 @@
 #dst 全局屏幕显示热键
 #end
 #src Toggle On-Screen Display
-#dst 切换屏幕显示
+#dst 切换 OSD 显示
 #end
 #src Show On-Screen Display
-#dst 显示屏幕显示
+#dst 显示 OSD
 #end
 #src Hide On-Screen Display
-#dst 隐藏屏幕显示
+#dst 隐藏 OSD
 #end
 #src Additional On-Screen Display properties
 #dst 附加屏幕显示属性
@@ -180,13 +180,13 @@
 #dst 显示系统时间
 #end
 #src Show On-Screen Display on captured screenshots and videos
-#dst 在捕获的截图和视频上显示屏幕显示
+#dst 在截图和录像中保留 OSD
 #end
 #src On-Screen Display server compatibility properties
 #dst 屏幕显示服务器兼容性属性
 #end
 #src Toggle On-Screen Display server blocking
-#dst 切换屏幕显示服务器阻止
+#dst 切换 OSD 服务器屏蔽状态
 #end
 #src More
 #dst 更多
@@ -253,7 +253,7 @@
 #dst 截图文件夹
 #end
 #src View
-#dst 视图
+#dst 查看
 #end
 
 #src Video capture
@@ -266,19 +266,19 @@
 #dst 视频捕获属性
 #end
 #src Frame size
-#dst 帧大小
+#dst 录制尺寸
 #end
 #src full frame
-#dst 全帧
+#dst 原始尺寸
 #end
 #src 1/2 frame
-#dst 1/2 帧
+#dst 原尺寸的 1/2
 #end
 #src 1/3 frame
-#dst 1/3 帧
+#dst 原尺寸的 1/3
 #end
 #src 1/4 frame
-#dst 1/4 帧
+#dst 原尺寸的 1/4
 #end
 #src Video format
 #dst 视频格式
@@ -347,7 +347,7 @@
 #dst 音频捕获属性
 #end
 #src Downmix multichannel audio to stereo
-#dst 将多声道音频降混为立体声
+#dst 多声道转立体声
 #end
 #src None
 #dst 无
@@ -431,7 +431,7 @@
 #dst 使用固件控制模式
 #end
 #src Override zero fan speed with hardware curve
-#dst 用硬件曲线覆盖零风扇转速
+#dst 零转速区间使用硬件风扇曲线
 #end
 #src Global monitoring hotkeys
 #dst 全局监控热键
@@ -458,7 +458,7 @@
 #dst 数值超出范围时报警
 #end
 #src Override graph name
-#dst 覆盖图表名称
+#dst 自定义图表名称
 #end
 #src Layered graph color
 #dst 分层图表颜色
@@ -494,10 +494,10 @@
 #dst 全局基准测试热键
 #end
 #src Begin recording
-#dst 开始录制
+#dst 开始记录
 #end
 #src End recording
-#dst 结束录制
+#dst 停止记录
 #end
 #src Benchmark results file properties
 #dst 基准测试结果文件属性
@@ -506,7 +506,7 @@
 #dst 基准测试结果文件
 #end
 #src Recreate existing benchmark results files
-#dst 重建现有基准测试结果文件
+#dst 覆盖已有基准测试结果文件
 #end
 #src Profile contents
 #dst 配置文件内容
@@ -599,10 +599,10 @@
 #dst 容器格式
 #end
 #src stereo rip
-#dst 立体声提取
+#dst 提取前置左右声道
 #end
 #src stereo mix
-#dst 立体声混音
+#dst 混合为立体声
 #end
 #src Mix multiple audio tracks
 #dst 混合多个音轨
@@ -739,4 +739,20 @@
 
 #src Minimum limit
 #dst 下限
+#end
+
+#src External application settings
+#dst 外部程序设置
+#end
+
+#src Launch priority
+#dst 启动时机
+#end
+
+#src before profile
+#dst 应用配置文件前
+#end
+
+#src after profile
+#dst 应用配置文件后
 #end

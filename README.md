@@ -8,13 +8,13 @@
 
 | 软件 | 已核对的正式版 | 已核对的测试版 | 本地化文件 |
 |---|---|---|---|
-| MSI Afterburner | 4.6.6（16757） | 4.6.7 Beta 2（16935）、Beta 4（17439） | `Localization/CHN`、`Skins/MSIWin11Dark-zh-CN.usf` |
-| RTSS | 7.3.7（28314） | 7.3.8 Beta 1（28315） | `RTSS/Localization/CHN`、`RTSS/Skins/Default4Chinese.usf` |
+| MSI Afterburner | 4.6.6（16757） | 4.6.7 Beta 2（16935）、Beta 3（17352）、Beta 4（17439）、Beta 5（19412） | `Localization/CHN`、`Skins/MSIWin11Dark-zh-CN.usf` |
+| RTSS | 7.3.7（28314） | 7.3.8 Beta 1（28315、28316） | `RTSS/Localization/CHN`、`RTSS/Skins/Default4Chinese.usf` |
 
 本地化包标识为 `CHN`，代码页为 936（GBK）。版本核对以安装包里的语言资源、可本地化界面和皮肤文件为准。
 
-- MSI Afterburner [MSI 下载页](https://www.msi.com/Landing/afterburner) · [开发者发布的 Beta 4](https://forums.guru3d.com/threads/msi-afterburner-v4-6-7-beta-1-is-approaching.458132/post-6453140)
-- RTSS [Guru3D 正式版](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) · [开发者发布的 7.3.8 Beta 1](https://forums.guru3d.com/threads/msi-afterburner-v4-6-7-beta-1-is-approaching.458132/post-6452793)
+- MSI Afterburner [MSI 下载页](https://www.msi.com/Landing/afterburner) · [Beta 4（17439）](https://forums.guru3d.com/threads/msi-afterburner-v4-6-7-beta-1-is-approaching.458132/post-6453140) · [Beta 5（19412）](https://ftp.nluug.nl/pub/games/PC/guru3d/afterburner/beta/%5BGuru3D%5D-MSIAfterburnerSetup467Beta5Build19412.rar)
+- RTSS [Guru3D 正式版](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) · [Beta 1（28315）](https://forums.guru3d.com/threads/msi-afterburner-v4-6-7-beta-1-is-approaching.458132/post-6452793) · [Beta 1（28316）](https://ftp.nluug.nl/pub/games/PC/guru3d/afterburner/beta/%5BGuru3D%5D-RTSSSetup738Beta1Build28316.rar)
 
 ## 项目结构
 
@@ -110,6 +110,8 @@ Localization\CHN\
 powershell -NoProfile -ExecutionPolicy Bypass -File .\Installer\Build.ps1
 ```
 
+发布构建可用 `-Version 1.0.6` 指定与发布标签一致的版本号。该值也用于 Windows 文件属性。
+
 ### 安装
 
 退出 MSI Afterburner，将仓库里的 `Localization\CHN` 复制到 MSI Afterburner 安装目录下的 `Localization`。如果已有 `CHN`，可先将旧文件夹备份到安装目录之外。
@@ -135,7 +137,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Installer\Build.ps1
 2. 把仓库中 `RTSS\Localization\CHN` 复制到安装目录的 `Localization`，把 `RTSS\Skins\Default4Chinese.usf` 复制到安装目录的 `Skins`。如果以前装过 RTSS 中文包，先将旧的 `Localization\CH` 或 `Localization\CHN` 备份到安装目录之外。
 3. 启动 RTSS，打开 `Setup`（设置）→「用户界面」，选择 `Simplified Chinese`（简体中文），再选择「RivaTunerStatisticsServer 中文版默认皮肤」。应用后重启 RTSS。
 
-RTSS 语言包覆盖属性、工具提示、叠加层编辑器、快捷键和编码器插件。新版皮肤加入 OSD 的上中、下中、左中、右中四个定位按钮，并将开关状态改为「开／关」。Metro 皮肤由 00pontiac 制作，中文皮肤由 OoOmn 制作。
+RTSS 语言包覆盖属性、工具提示、叠加层编辑器、快捷键和编码器插件，其中保留了旧版 zzz 汉化的部分译文。新版皮肤加入 OSD 的上中、下中、左中、右中四个定位按钮，并将开关状态改为「开／关」。Metro 皮肤由 00pontiac 制作，中文皮肤由 OoOmn 制作。
 
 ## 验证方法
 

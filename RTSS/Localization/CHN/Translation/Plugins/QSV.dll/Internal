@@ -2,16 +2,16 @@
 #dst 软件模拟
 #end
 #src hardware accelerated via %s on device 1
-#dst 通过硬件设备1 %s 加速
+#dst 通过 %s 在设备 1 上进行硬件加速
 #end
 #src hardware accelerated via %s on device 2
-#dst 通过硬件设备2 %s 加速
+#dst 通过 %s 在设备 2 上进行硬件加速
 #end
 #src hardware accelerated via %s on device 3
-#dst 通过硬件设备3 %s 加速
+#dst 通过 %s 在设备 3 上进行硬件加速
 #end
 #src hardware accelerated via %s on device 4
-#dst 通过硬件设备4 %s 加速
+#dst 通过 %s 在设备 4 上进行硬件加速
 #end
 #src Intel QuickSync H.264 %s, async depth %d
 #dst Intel QuickSync H.264 %s, 异步深度 %d

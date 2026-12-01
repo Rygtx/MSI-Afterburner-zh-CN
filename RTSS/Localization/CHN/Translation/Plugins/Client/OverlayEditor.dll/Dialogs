@@ -1,5 +1,5 @@
 #src Add embedded object
-#dst 添加一个内置对象
+#dst 添加嵌入对象
 #end
 #src Data source
 #dst 数据来源
@@ -14,10 +14,10 @@
 #dst 添加当前值宏
 #end
 #src Add embedded graph
-#dst 添加一个嵌入式图形
+#dst 添加嵌入图表
 #end
 #src Add embedded image
-#dst 添加图片
+#dst 添加嵌入图像
 #end
 #src use current template
 #dst 使用当前模板
@@ -29,7 +29,7 @@
 #dst 使用静态图像
 #end
 #src Embedded animated image settings
-#dst 内置动画图像设置
+#dst 嵌入动画图像设置
 #end
 #src Image template
 #dst 图片模板
@@ -41,13 +41,13 @@
 #dst 高度，单位为像素，如果为负数则为字符
 #end
 #src Sprite animation minimum, in data source units
-#dst Sprite 动画的最小值，以数据源为单位
+#dst 子图动画最小值（数据源单位）
 #end
 #src Sprite animation maximum, in data source units
-#dst Sprite 动画的最大值，以数据源为单位
+#dst 子图动画最大值（数据源单位）
 #end
 #src Sprite animation bias
-#dst Sprite 动画的偏移
+#dst 子图动画偏移
 #end
 #src Minimum rotation angle
 #dst 最小旋转角度
@@ -56,28 +56,28 @@
 #dst 最大旋转角度
 #end
 #src Sprite X, in pixels
-#dst Sprite X, 以像素为单位
+#dst 子图 X 坐标（像素）
 #end
 #src Sprite Y, in pixels
-#dst Sprite Y, 以像素为单位
+#dst 子图 Y 坐标（像素）
 #end
 #src Sprite width, in pixels
-#dst Sprite 宽度, 以像素为单位
+#dst 子图宽度（像素）
 #end
 #src Sprite height, in pixels
-#dst Sprite 高度, 以像素为单位
+#dst 子图高度（像素）
 #end
 #src Rotation angle
 #dst 旋转角度
 #end
 #src Sprites number
-#dst Sprites 数量
+#dst 子图总数
 #end
 #src Sprites number per line
-#dst 每行 Sprites 数量
+#dst 每行子图数
 #end
 #src Resize image to layer extent
-#dst 将图像调整到图层范围
+#dst 缩放图像以适应图层尺寸
 #end
 #src Embedded graph settings
 #dst 嵌入式图形设置
@@ -110,19 +110,19 @@
 #dst 自动缩放图形
 #end
 #src Graph style
-#dst 图形样式
+#dst 图表样式
 #end
 #src graph
-#dst 图表
+#dst 折线图
 #end
 #src diagram
-#dst 示意图
+#dst 填充图
 #end
 #src barchart
 #dst 条形图
 #end
 #src bar range
-#dst 条形图范围
+#dst 范围条形图
 #end
 #src Graph background
 #dst 图形背景
@@ -152,7 +152,7 @@
 #dst 镜像
 #end
 #src Resize graph to layer extent
-#dst 将图形大小调整为图层范围
+#dst 缩放图表以适应图层尺寸
 #end
 #src Embedded image settings
 #dst 嵌入图像设置
@@ -176,19 +176,19 @@
 #dst 文字大小，以百分比为单位
 #end
 #src Text alignment, in symbols, left or right if negative
-#dst 文本对齐方式，以符号表示，如果为负则向左或向右
+#dst 文本对齐宽度（字符数，负值右对齐）
 #end
 #src Use fixed size alignment
-#dst 使用固定大小对齐
+#dst 使用固定宽度对齐
 #end
 #src Resize layer to content
 #dst 根据内容调整图层大小
 #end
 #src Manual extent origin
-#dst 手动范围原点
+#dst 手动尺寸锚点
 #end
 #src Sticky layer position
-#dst 粘性层位置
+#dst 图层贴靠位置
 #end
 #src Margins
 #dst 边距
@@ -215,10 +215,10 @@
 #dst 识别码
 #end
 #src Overlay data source properties
-#dst 叠加数据源属性
+#dst 叠加层数据源属性
 #end
 #src Name
-#dst 命名
+#dst 名称
 #end
 #src Units
 #dst 单位
@@ -227,7 +227,7 @@
 #dst 格式
 #end
 #src Correction formula
-#dst 纠正公式
+#dst 修正公式
 #end
 #src HWiNFO64 sensor properties
 #dst HWiNFO64 传感器属性
@@ -266,7 +266,7 @@
 #dst 使用实例索引而不是名称
 #end
 #src Overlay data sources
-#dst 叠加数据的来源
+#dst 叠加层数据源
 #end
 #src Setup
 #dst 设置
@@ -278,10 +278,10 @@
 #dst 移除
 #end
 #src Ovelay editor
-#dst 叠加编辑器
+#dst 叠加层编辑器
 #end
 #src Overlay properties
-#dst 叠加属性
+#dst 叠加层属性
 #end
 #src Environment variables
 #dst 环境变量
@@ -302,13 +302,13 @@
 #dst Ping地址
 #end
 #src Select sprite
-#dst 选择sprite
+#dst 选择子图
 #end
 #src Text tables
-#dst 文字表格
+#dst 文本表格
 #end
 #src Text table properties
-#dst 文本表的属性
+#dst 文本表格属性
 #end
 #src Value
 #dst 值
@@ -317,19 +317,19 @@
 #dst 单元格大小，百分比
 #end
 #src Cell alignment, in symbols
-#dst 单元格数量，百分比
+#dst 单元格对齐宽度（字符数）
 #end
 #src Table edit mode
-#dst 表编辑模式
+#dst 表格编辑方式
 #end
 #src lines
-#dst 行数
+#dst 按行
 #end
 #src cells
-#dst 单元格数
+#dst 按单元格
 #end
 #src Text table cell properties
-#dst 文本表格单元格的属性
+#dst 单元格属性
 #end
 #src Line name
 #dst 行名

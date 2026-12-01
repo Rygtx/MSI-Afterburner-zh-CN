@@ -5,10 +5,10 @@
 #dst 屏幕显示
 #end
 #src Show On-Screen Display
-#dst 显示屏幕显示
+#dst 显示 OSD
 #end
 #src Toggle On-Screen Display
-#dst 切换屏幕显示
+#dst 切换 OSD 显示
 #end
 #src Overlay editor plugin
 #dst 叠加层编辑器插件
@@ -95,10 +95,10 @@
 #dst 浏览
 #end
 #src View
-#dst 视图
+#dst 查看
 #end
 #src Show On-Screen Display on captured screenshots and videos
-#dst 在捕获的屏幕截图和视频上显示屏幕显示[OSD]
+#dst 在截图和录像中保留 OSD
 #end
 #src Videos
 #dst 视频
@@ -137,31 +137,31 @@
 #dst 3D应用程序
 #end
 #src Frame size
-#dst 画面大小
+#dst 录制尺寸
 #end
 #src full frame
-#dst 全画面
+#dst 原始尺寸
 #end
 #src 1/2 frame
-#dst 1/2 画面
+#dst 原尺寸的 1/2
 #end
 #src 1/3 frame
-#dst 1/3 画面
+#dst 原尺寸的 1/3
 #end
 #src 1/4 frame
-#dst 1/4 画面
+#dst 原尺寸的 1/4
 #end
 #src Audio stream
 #dst 音频流
 #end
 #src Downmix multichannel audio to stereo
-#dst 将多声道音频降混为立体声
+#dst 多声道转立体声
 #end
 #src stereo rip
-#dst 立体声翻录
+#dst 提取前置左右声道
 #end
 #src stereo mix
-#dst 立体声混音
+#dst 混合为立体声
 #end
 #src Mix multiple audio tracks
 #dst 混合多个音轨
@@ -173,13 +173,13 @@
 #dst 自动选择
 #end
 #src DirectSound capture device
-#dst 捕获DirectSound设备
+#dst DirectSound 录音设备
 #end
 #src WASAPI playback device
-#dst 播放WASAPI设备
+#dst WASAPI 播放设备
 #end
 #src WASAPI capture device
-#dst 捕获WASAPI设备
+#dst WASAPI 录音设备
 #end
 #src There are no devices
 #dst 没有设备
@@ -191,7 +191,7 @@
 #dst 音频源#2
 #end
 #src Push-To-Talk hotkey
-#dst 一键通话热键
+#dst 按键通话热键
 #end
 #src There are no devices available
 #dst 没有可用的设备
@@ -221,25 +221,25 @@
 #dst 启用自动预录模式
 #end
 #src Benchmark
-#dst 基准
+#dst 基准测试
 #end
 #src Begin recording
-#dst 开始录制
+#dst 开始记录
 #end
 #src End recording
-#dst 结束录制
+#dst 停止记录
 #end
 #src Benchmark properties
-#dst 基准属性
+#dst 基准测试选项
 #end
 #src Benchmark results file
 #dst 基准测试结果文件
 #end
 #src Recreate existing benchmark results files
-#dst 重新创建现有的基准测试结果文件
+#dst 覆盖已有基准测试结果文件
 #end
 #src Profiles
-#dst 个人资料
+#dst 配置文件
 #end
 #src Programmable profile modifier 1
 #dst 可编程配置文件修改器 1
@@ -260,19 +260,19 @@
 #dst 说明
 #end
 #src Target profile (leave blank for global)
-#dst 目标配置文件（为全局留空）
+#dst 目标配置文件（留空为全局）
 #end
 #src Target profile property
 #dst 目标配置文件属性
 #end
 #src Modifier type
-#dst 修饰符类型
+#dst 修改方式
 #end
 #src set
 #dst 设置
 #end
 #src add
-#dst 添加
+#dst 在原值上增减
 #end
 #src Preset
 #dst 预设
@@ -296,7 +296,7 @@
 #dst 降低扫描线同步索引
 #end
 #src Hide On-Screen Display
-#dst 隐藏屏幕显示
+#dst 隐藏 OSD
 #end
 #src Modifier value
 #dst 修改值

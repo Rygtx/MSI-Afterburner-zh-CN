@@ -1,5 +1,7 @@
 param(
-    [string]$OutputDirectory = (Join-Path $PSScriptRoot 'dist')
+    [string]$OutputDirectory = (Join-Path $PSScriptRoot 'dist'),
+    [ValidatePattern('^[0-9]+\.[0-9]+\.[0-9]+$')]
+    [string]$Version = '1.0.6'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -42,11 +44,17 @@ try {
 
     $output = New-Item -Path $OutputDirectory -ItemType Directory -Force
     $exe = Join-Path $output.FullName 'Afterburner-RTSS-zh-CN-Setup.exe'
+    $versionSource = Join-Path $temporary 'AssemblyVersion.cs'
+    $assemblyVersion = "${Version}.0"
+    @"
+[assembly: System.Reflection.AssemblyFileVersion("$assemblyVersion")]
+[assembly: System.Reflection.AssemblyVersion("$assemblyVersion")]
+"@ | Set-Content -LiteralPath $versionSource -Encoding ASCII
     $options = @(
         '/nologo', '/langversion:5', '/target:winexe', '/platform:anycpu', '/optimize+', '/codepage:65001'
         '/reference:System.IO.Compression.dll', '/reference:System.Windows.Forms.dll', '/reference:System.Drawing.dll'
         "/win32manifest:$PSScriptRoot\app.manifest", "/resource:$archive,ZhCnPayload.zip", "/out:$exe"
-        "$PSScriptRoot\Program.cs", "$PSScriptRoot\Installation.cs"
+        "$PSScriptRoot\Program.cs", "$PSScriptRoot\Installation.cs", $versionSource
     )
     & $compiler @options
     if ($LASTEXITCODE -ne 0) { throw "Compiler exited with code $LASTEXITCODE" }

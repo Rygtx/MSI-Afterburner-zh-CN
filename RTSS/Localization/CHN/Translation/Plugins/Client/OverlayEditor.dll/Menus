@@ -29,13 +29,13 @@
 #dst 导入
 #end
 #src Data sources
-#dst 数据来源
+#dst 数据源
 #end
 #src Edit\tCtrl+D
 #dst 编辑\tCtrl+D
 #end
 #src Tables
-#dst 表
+#dst 表格
 #end
 #src Edit\tCtrl+T
 #dst 编辑\tCtrl+T
@@ -44,7 +44,7 @@
 #dst 图层
 #end
 #src Add\tInsert
-#dst 添加\t插入
+#dst 添加\tInsert
 #end
 #src Remove\tDelete
 #dst 移除\tDelete
@@ -87,7 +87,7 @@
 #dst 显示网格
 #end
 #src Show checkerboard
-#dst 显示格子板
+#dst 显示棋盘格背景
 #end
 #src Dark background
 #dst 深色背景

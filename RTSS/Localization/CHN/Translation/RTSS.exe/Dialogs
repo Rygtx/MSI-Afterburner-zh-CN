@@ -8,13 +8,13 @@
 #dst 隐藏预先创建的配置文件
 #end
 #src Update checking properties
-#dst 更新检测
+#dst 更新检查
 #end
 #src Check for available product updates
 #dst 检查可用的软件更新
 #end
 #src Check for available product beta versions
-#dst 检查可用的软件测试版本
+#dst 同时检查测试版
 #end
 #src never
 #dst 从不
@@ -23,13 +23,13 @@
 #dst 每次启动时
 #end
 #src on startup daily
-#dst 程序启动时 一天一次
+#dst 启动时（每天一次）
 #end
 #src on startup weekly
-#dst 程序启动时 一周一次
+#dst 启动时（每周一次）
 #end
 #src on startup monthly
-#dst 程序启动时 一月一次
+#dst 启动时（每月一次）
 #end
 #src Check now
 #dst 立即检查
@@ -38,22 +38,22 @@
 #dst FCAT 选项
 #end
 #src Enable frame color indicator
-#dst 启用帧刷新颜色指示器
+#dst 启用帧颜色标记
 #end
 #src color sequence
-#dst 色彩顺序
+#dst 颜色序列
 #end
 #src 2 bars
-#dst 2 列
+#dst 2 条色带
 #end
 #src 3 bars
-#dst 3 列
+#dst 3 条色带
 #end
 #src 4 bars
-#dst 4 列
+#dst 4 条色带
 #end
 #src moving bar
-#dst 移动列
+#dst 移动色带
 #end
 #src latency marker
 #dst 延迟标记
@@ -62,19 +62,19 @@
 #dst 统计选项
 #end
 #src Framerate averaging interval (in milliseconds)
-#dst 平均帧率计算间隔（以毫秒为单位）
+#dst 帧率平均区间（毫秒）
 #end
 #src Refresh period (in milliseconds)
 #dst 刷新周期（以毫秒为单位）
 #end
 #src Display integer framerate
-#dst 显示整数帧率（关闭显示小数点后1位）
+#dst 以整数显示帧率
 #end
 #src Display maximum frametime
-#dst 显示帧生成时间最大值
+#dst 显示最长帧时间
 #end
 #src Enable frametime history overlay
-#dst 启用帧生成时间历史图表显示
+#dst 显示帧时间历史图
 #end
 #src Frametime calculation point
 #dst 帧时间采样点
@@ -83,7 +83,7 @@
 #dst 帧开始
 #end
 #src frame presentation
-#dst 帧展示
+#dst 帧提交
 #end
 #src Peak framerate calculation mode
 #dst 峰值帧率计算模式
@@ -119,25 +119,25 @@
 #dst 启用专用编码服务器服务
 #end
 #src 32-bit
-#dst 32-位
+#dst 32 位
 #end
 #src 64-bit
-#dst 64-位
+#dst 64 位
 #end
 #src Enable 64-bit applications support service
-#dst 启用64-位应用程序支持服务
+#dst 启用 64 位应用程序支持服务
 #end
 #src Enable benchmark mode
-#dst 启用基准模式
+#dst 启用基准测试模式
 #end
 #src Enable framerate limiter
 #dst 启用帧率限制器
 #end
 #src front edge sync
-#dst 前端同步
+#dst 前沿同步
 #end
 #src back edge sync
-#dst 后端同步
+#dst 后沿同步
 #end
 #src Enable passive waiting
 #dst 启用被动等待
@@ -146,7 +146,7 @@
 #dst 注入
 #end
 #src Use Microsoft Detours API hooking
-#dst 使用 Microsoft Detours 挂钩 API
+#dst 使用 Microsoft Detours 进行 API 挂钩
 #end
 #src Injection delay (in milliseconds)
 #dst 注入延迟（以毫秒为单位）
@@ -162,10 +162,10 @@
 #dst 注入 NVIDIA Reflex 休眠调用
 #end
 #src before frame presentation
-#dst 提交帧之前
+#dst 帧提交前
 #end
 #src after frame presentation
-#dst 提交帧之后
+#dst 帧提交后
 #end
 #src Plugins
 #dst 插件

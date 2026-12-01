@@ -20,13 +20,13 @@
 #dst 设备 4
 #end
 #src Target usage
-#dst 目标用法
+#dst 编码预设
 #end
 #src Best speed
-#dst 最佳速度
+#dst 最快速度
 #end
 #src Best quality
-#dst 最佳品质
+#dst 最高画质
 #end
 #src 50 Mbps
 #dst 50 Mbps
